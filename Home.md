@@ -1,8 +1,8 @@
 ## What is Neoman?
 
-Neoman is a project template engine that stays out of your way. It takes a high-quality code base you wish to reuse and, with a drop-in configuration folder, turns it into a project template.
+Neoman is a project template engine that stays out of your way. It takes a high-quality code base you'd like to reuse and, with the help of a drop-in configuration folder, turns it into a project template.
 
-More precisely, Neoman follows the [Seperation of Concerns (SoC)][1] principle of software engineering. By keeping your code free of engine-specific markup, you achieve faster and more pain-free project template development cycles, better testability (no code gets broken by the template-making process), and therefore more resilient templates.
+More precisely, Neoman follows the [Separation of Concerns (SoC)][1] principle of software engineering. By keeping your code free of engine-specific markup, you achieve faster and more pain-free project template development cycles, better testability (no code gets broken by the template-making process), and therefore more resilient templates.
 
 ## How is Neoman different?
 
@@ -22,6 +22,6 @@ With Neoman, your template configuration resides entirely within a .neoman.confi
 
 ## Okay, I want to tinker and try this out!
 
-Great! Please review our [Getting Started](Getting-Started) section, as well as the [Configuration Overview](Configuration-Overview) section for a general idea of how to begin.
+Great! Please check out the [Configuration Overview](Configuration-Overview) section for a general idea of how to begin.
 
 [1]: https://stackoverflow.com/questions/98734/what-is-separation-of-concerns
