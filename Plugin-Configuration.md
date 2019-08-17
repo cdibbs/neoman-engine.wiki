@@ -15,10 +15,16 @@ The plugin configuration section with the top-level key `configurations` provide
         "html": {
             "files": ["**/*.html"],
             "plugin": "xml"
+            "#": "No origin means it defaults to looking on neoman.io/plugins/"
+        },
+        "myown": {
+            "files": ["**/*.csv"],
+            "originUri": "http://example.com/neoman-plugins/mine.js"
         },
         "json": {
             "files": ["**/*.json"],
-            "plugin": "json"
+            "plugin": "json",
+            "pluginOptions": { }
         }
     }
 ```
