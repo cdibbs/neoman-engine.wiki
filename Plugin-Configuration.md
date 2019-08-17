@@ -14,7 +14,7 @@ The plugin configuration section with the top-level key `configurations` provide
         },
         "html": {
             "files": ["**/*.html"],
-            "plugin": "xml"
+            "plugin": "xml",
             "#": "No origin means it defaults to looking on neoman.io/plugins/"
         },
         "myown": {
